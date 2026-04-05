@@ -1,0 +1,17 @@
+# Web Scraping Project
+
+This project is a Python-based web scraper that extracts product information such as name, price, and rating from an e-commerce website.
+
+## Features
+- Multi-page data extraction
+- Clean and structured data collection
+- CSV file export using Pandas
+
+## Tech Stack
+- Python
+- Requests
+- BeautifulSoup
+- Pandas
+
+## Output
+The scraped data is saved in a CSV file (books_data.csv).
